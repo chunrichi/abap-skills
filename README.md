@@ -10,7 +10,7 @@ A collection of [GitHub Copilot](https://github.com/features/copilot) skills for
 
 ## Usage
 
-Copy the desired skill folder into your project's `.github/prompts/skills/` directory (or the location configured for your Copilot setup). Copilot will automatically pick up the skill when relevant.
+Copy the desired skill folder into your project's `.github/skills/` directory (or the location configured for your Copilot setup). Copilot will automatically pick up the skill when relevant.
 
 ## License
 
